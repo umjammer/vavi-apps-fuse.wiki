@@ -11,7 +11,7 @@
     * using googledrivefs [GoogleDriveCopyOption](https://github.com/umjammer/vavi-apps-fuse/blob/c4d802993ad906520069510b9371a79c9f6780a0/src/test/java/GoogleOCR.java#L128)
 
  * extract plain text from the GDocs
-    * [reference](https://gist.github.com/umjammer/30b1977bfaa0c36241261016052669ae)
+    * [reference](https://stackoverflow.com/questions/5671988/how-to-extract-just-plain-text-from-doc-docx-files)
     * [xml to plain text](https://github.com/umjammer/vavi-apps-fuse/blob/c4d802993ad906520069510b9371a79c9f6780a0/src/test/java/GoogleOCR.java#L150-L165)
 
 ## Program
