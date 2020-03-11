@@ -18,6 +18,16 @@
 
 https://github.com/umjammer/vavi-apps-fuse/blob/master/src/test/java/GoogleOCR.java
 
-## Result
+## Result 2020-03-11
+
+[例のチェッカー](https://github.com/umjammer/vavi-speech/blob/master/src/test/java/Test14.java)で校正してみる。
+極めて精度が良い。数年前とは別物になっている。500ページに渡り文字化けした記号の羅列が一つもなかった。後は、
+
+ * 名字などの固有名詞
+ * 常用漢字以外 (まぁしゃーなし)
+ * わからなかったところを適当に正しい文に無理やり直しているところがある、これ校正に引っかからなくなるので問題
+ * ルビ (人間でも厳しいこの解像度でできるようになったら凄い、こここそ予測変換の出番じゃなかろうか)
+
+サンプルが時代物だったので少々難敵だったかも。現代文オンリーならすごい精度なんじゃなかろうか？
 
 ![result](https://lh3.googleusercontent.com/LDuX11nX_Blm6g_ROpMnoWG_6cOnt8B8Knyn2v1zi0gjkUgFgKP-ABbbBceo4fe3YbUh6HvJObBGWcl8F1yGFYmaZrtzbWO_jtUsBB7Do_JVYxXUBGmfz3IMLOdrpbfliUvRY0bxLg=w2400)
