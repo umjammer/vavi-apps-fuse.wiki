@@ -17,3 +17,7 @@
 ## Program
 
 https://github.com/umjammer/vavi-apps-fuse/blob/master/src/test/java/GoogleOCR.java
+
+## Result
+
+![result](https://lh3.googleusercontent.com/LDuX11nX_Blm6g_ROpMnoWG_6cOnt8B8Knyn2v1zi0gjkUgFgKP-ABbbBceo4fe3YbUh6HvJObBGWcl8F1yGFYmaZrtzbWO_jtUsBB7Do_JVYxXUBGmfz3IMLOdrpbfliUvRY0bxLg=w2400)
