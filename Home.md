@@ -1,1 +1,81 @@
-Welcome to the vavi-apps-fuse wiki!
+## Installation
+
+ * [googledrive (v3)](https://github.com/umjammer/vavi-apps-fuse/wiki/Home#-googledrive-v3)
+ * [onedrive (v1)]()
+ * [onedrive (graph)]()
+
+### ![googledrive](https://img.icons8.com/color/24/000000/google-drive.png) googledrive (v3)
+
+#### Application Credential
+
+https://console.developers.google.com/
+
+#### Property Files
+
+ 1. googledrive.json
+
+download from [[credentials >> your_id >> download json]](https://console.developers.google.com/) 
+ and locate it into `${HOME}/.vavifuse/googledrive.json`
+
+ 2. credentials.properties
+
+```shell
+$ cat ${HOME}/.vavifuse/credentials.properties
+google.password.xxx@yyy.zzz=your_password
+google.totpSecret.xxx@yyy.zzz=your_totp_secret
+```
+
+### ![onedrive](https://img.icons8.com/color/24/000000/skydrive.png) onedrive (v1)
+
+#### Application Credential
+
+https://github.com/umjammer/OneDriveJavaSDK#registration
+
+#### Property Files
+
+ 1. onedrive.properties
+
+```shell
+$ cat ${HOME}/.vavifuse/onedrive.properties
+onedrive.clientId=your_client_id
+onedrive.clientSecret=your_client_swcret
+onedrive.redirectUrl=http://localhost:30000
+```
+
+ 2. credentials.properties
+
+```shell
+$ cat ${HOME}/.vavifuse/credentials.properties
+microsoft.password.xxx@yyy.zzz=your_password
+microsoft.totpSecret.xxx@yyy.zzz=your_totp_secret
+```
+
+### ![onedrive](https://img.icons8.com/color/24/000000/skydrive.png) onedrive (graph)
+
+#### Application Credential
+
+https://portal.azure.com/#blade/Microsoft_AAD_RegisteredApps/ApplicationsListBlade
+
+#### Property Files
+
+ 1. onedrive.properties
+
+```shell
+$ cat ${HOME}/.vavifuse/onedrive.properties
+microsoft.graph.clientId=your_client_id
+microsoft.graph.clientSecret=your_client_swcret
+microsoft.graph.redirectUrl=http://localhost:30000
+```
+
+ 2. credentials.properties
+
+```shell
+$ cat ${HOME}/.vavifuse/credentials.properties
+microsoft.password.xxx@yyy.zzz=your_password
+microsoft.totpSecret.xxx@yyy.zzz=your_totp_secret
+```
+
+
+----
+ * <a href="https://icons8.com/icon/13630/google-ドライブ">Google Drive icon by Icons8</a>
+ * <a href="https://icons8.com/icon/13638/onedrive">OneDrive icon by Icons8</a>
