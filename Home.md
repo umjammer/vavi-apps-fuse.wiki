@@ -1,8 +1,8 @@
 ## Installation
 
- * [googledrive (v3)](https://github.com/umjammer/vavi-apps-fuse/wiki/Home#-googledrive-v3)
- * [onedrive (v1)]()
- * [onedrive (graph)]()
+ * [googledrive (v3)](https://github.com/umjammer/vavi-apps-fuse/wiki#-googledrive-v3)
+ * [onedrive (v1)](https://github.com/umjammer/vavi-apps-fuse/wiki#-onedrive-v1)
+ * [onedrive (graph)](https://github.com/umjammer/vavi-apps-fuse/wiki#-onedrive-graph)
 
 ### ![googledrive](https://img.icons8.com/color/24/000000/google-drive.png) googledrive (v3)
 
