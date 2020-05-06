@@ -12,12 +12,12 @@ https://console.developers.google.com/
 
 #### Property Files
 
- 1. googledrive.json
+ 1. application credential
 
 download from [[credentials >> your_id >> download json]](https://console.developers.google.com/) 
  and locate it into `${HOME}/.vavifuse/googledrive.json`
 
- 2. credentials.properties
+ 2. user credential
 
 ```shell
 $ cat ${HOME}/.vavifuse/credentials.properties
@@ -33,7 +33,7 @@ https://github.com/umjammer/OneDriveJavaSDK#registration
 
 #### Property Files
 
- 1. onedrive.properties
+ 1. application credential
 
 ```shell
 $ cat ${HOME}/.vavifuse/onedrive.properties
@@ -42,7 +42,7 @@ onedrive.clientSecret=your_client_swcret
 onedrive.redirectUrl=http://localhost:30000
 ```
 
- 2. credentials.properties
+ 2. user credential
 
 ```shell
 $ cat ${HOME}/.vavifuse/credentials.properties
@@ -58,7 +58,7 @@ https://portal.azure.com/#blade/Microsoft_AAD_RegisteredApps/ApplicationsListBla
 
 #### Property Files
 
- 1. onedrive.properties
+ 1. application credential
 
 ```shell
 $ cat ${HOME}/.vavifuse/onedrive.properties
@@ -67,7 +67,7 @@ microsoft.graph.clientSecret=your_client_swcret
 microsoft.graph.redirectUrl=http://localhost:30000
 ```
 
- 2. credentials.properties
+ 2. user credential
 
 ```shell
 $ cat ${HOME}/.vavifuse/credentials.properties
