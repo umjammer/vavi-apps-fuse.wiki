@@ -77,5 +77,7 @@ microsoft.totpSecret.xxx@yyy.zzz=your_totp_secret
 
 
 ----
- * <a href="https://icons8.com/icon/13630/google-ドライブ">Google Drive icon by Icons8</a>
- * <a href="https://icons8.com/icon/13638/onedrive">OneDrive icon by Icons8</a>
+<sub>
+ <a href="https://icons8.com/icon/13630/google-ドライブ">Google Drive icon by Icons8</a> / 
+ <a href="https://icons8.com/icon/13638/onedrive">OneDrive icon by Icons8</a>
+</sub>
