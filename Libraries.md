@@ -1,6 +1,6 @@
 # Libraries
 
-## onedrive
+## ![onedrive](https://img.icons8.com/color/48/000000/skydrive.png) onedrive
 
 ### SDK
 
@@ -8,19 +8,19 @@
   * [onedrive-java-client](https://github.com/iterate-ch/onedrive-java-client) (cyberduck version, v2 graph)
   * [msgraph-sdk-java](https://github.com/microsoftgraph/msgraph-sdk-java) (v2 graph) 🎯
 
-## googledrive
+## ![googledrive](https://img.icons8.com/color/48/000000/google-drive.png) googledrive
 
 ### SDK
 
   * [google-api-java-client](https://developers.google.com/api-client-library/java/)
 
-## box
+## ![box.com](https://box.com/favicon.ico) box
 
 ### SDK
 
   * [box-java-sdk](https://github.com/box/box-java-sdk)
 
-## dropbox
+## <img src="https://img.icons8.com/color/48/000000/dropbox.png"/> dropbox
 
 ### SDK
 
@@ -57,7 +57,7 @@
 
  * https://github.com/Alluxio/alluxio/tree/master/integration/fuse (memory)
 
-## java.nio.file.spi.FileSystemProvider
+## ![java](https://img.icons8.com/color/48/000000/java-coffee-cup-logo.png) java.nio.file.spi.FileSystemProvider
 
  * https://github.com/elek/jfs (googledrive v1)
  * https://github.com/usrflo/encfs4j (encrypted)
@@ -79,3 +79,11 @@
  * [cyberduck](https://github.com/iterate-ch/cyberduck)
  * [truevfs](http://truevfs.net/)
  * [jbossvfs](https://github.com/jbossas/jboss-vfs)
+
+----
+<sub>
+ <a href="https://icons8.com/icon/13630/google-ドライブ">Google Drive</a> / 
+ <a href="https://icons8.com/icon/13638/onedrive">OneDrive</a> / 
+ <a href="https://icons8.com/icon/13657/dropbox">Dropbox</a> / 
+ <a href="https://icons8.com/icon/13679/java-coffee-cupのロゴ">Java Coffee Cup Logo icon by Icons8</a>
+</sub>
