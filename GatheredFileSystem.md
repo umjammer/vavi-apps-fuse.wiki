@@ -1,4 +1,4 @@
-# Gathered FileSystem (gatheredfs)
+# Gathered FileSystem ([gatheredfs](https://github.com/umjammer/vavi-apps-fuse/tree/master/src/main/java/vavi/nio/file/gathered))
 
 Gathering any kind of storages into one filesystem!
 
