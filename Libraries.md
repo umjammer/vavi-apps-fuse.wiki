@@ -4,42 +4,41 @@
 
 ### SDK
 
-  * [OneDriveJavaSDK](https://github.com/tawalaya/OneDriveJavaSDK) (v1)
-  * [onedrive-java-client](https://github.com/iterate-ch/onedrive-java-client) (cyberduck version, v2 graph)
+  * [OneDriveJavaSDK](https://github.com/tawalaya/OneDriveJavaSDK) (v1) 📌
+    * [patch for vavi-apps-fuse](https://github.com/umjammer/OneDriveJavaSDK) 🐣
+  * [onedrive-java-client](https://github.com/iterate-ch/onedrive-java-client) (cyberduck version, v2 graph) 📌
   * [msgraph-sdk-java](https://github.com/microsoftgraph/msgraph-sdk-java) (v2 graph) 🎯
 
 ## ![googledrive](https://img.icons8.com/color/48/000000/google-drive.png) googledrive
 
 ### SDK
 
-  * [google-api-java-client](https://developers.google.com/api-client-library/java/)
+  * [google-api-java-client](https://developers.google.com/api-client-library/java/) 🎯
 
 ## ![box.com](https://box.com/favicon.ico) box
 
 ### SDK
 
-  * [box-java-sdk](https://github.com/box/box-java-sdk)
+  * [box-java-sdk](https://github.com/box/box-java-sdk) 🎯
 
 ## <img src="https://img.icons8.com/color/48/000000/dropbox.png"/> dropbox
 
 ### SDK
 
-  * [dropbox-core-sdk](https://github.com/dropbox/dropbox-sdk-java)
+  * [dropbox-core-sdk](https://github.com/dropbox/dropbox-sdk-java) 🎯
 
 ## Amazon Data Cloud
 
 ### SDK
 
- * [amazon](https://github.com/yetisno/ACD-JAPI)
+ * [amazon](https://github.com/yetisno/ACD-JAPI) 📌
 
 ## fuse
 
  * [javafs](https://github.com/puniverse/javafs) 🎯
-   * [patch for javafs](https://github.com/umjammer/javafs)
- * [jnr-fuse](https://github.com/SerCeMan/jnr-fuse)
+   * [patch for vavi-apps-fuse](https://github.com/umjammer/javafs) 🐣
+ * [jnr-fuse](https://github.com/SerCeMan/jnr-fuse) 🎯
  * [fuse-jna](https://github.com/EtiennePerot/fuse-jna) 🎯
-   * [fuse-jna for java nio file](https://github.com/umjammer/vavi-apps-fuse/blob/master/src/main/java/vavi/net/fuse/JavaFsFS.java)
-
 
 ### fuse-jna
 
@@ -62,7 +61,7 @@
  * https://github.com/elek/jfs (googledrive v1)
  * https://github.com/usrflo/encfs4j (encrypted)
  * https://github.com/platformlayer/openstack-fileprovider (OpenStack Swift)
- * https://github.com/google/jimfs (memory)
+ * https://github.com/google/jimfs (memory) 🎯 for test
  * https://github.com/marschall/zipfilesystem-standalone (zip)
  * https://github.com/lucastheisen/jsch-nio (ssh, sftp)
  * https://github.com/heikkipora/Amazon-S3-FileSystem-NIO2 (aws s3)
@@ -72,11 +71,15 @@
 
  * https://github.com/fge/java7-fs-ftp (ftp)
  * https://github.com/fge/java7-fs-dropbox (dropbox) 🎯
+   * [patch for vavi-apps-fuse](https://github.com/umjammer/java7-fs-dropbox) 🐣
  * https://github.com/fge/java7-fs-box (box) 🎯
+   * [patch for vavi-apps-fuse](https://github.com/umjammer/java7-fs-box) 🐣
 
 ## vfs
 
- * [cyberduck](https://github.com/iterate-ch/cyberduck)
+ * [apache-commns-vsf2]() 🎯
+ * [cyberduck](https://github.com/iterate-ch/cyberduck) 🎯
+   * [for java nio file](https://github.com/umjammer/java-nio-file-cyberduck) 🐣
  * [truevfs](http://truevfs.net/)
  * [jbossvfs](https://github.com/jbossas/jboss-vfs)
 
