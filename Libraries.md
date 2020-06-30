@@ -66,6 +66,8 @@
  * https://github.com/lucastheisen/jsch-nio (ssh, sftp)
  * https://github.com/heikkipora/Amazon-S3-FileSystem-NIO2 (aws s3)
  * https://github.com/fge/java7-fs-base (java nio file base) 🎯
+ * https://github.com/sshtools/vfs2nio (vfs2)
+ * https://github.com/routp/fswatch (WatchService)
 
 ### java7-fs
 
