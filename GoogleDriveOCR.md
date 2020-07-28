@@ -16,7 +16,7 @@
 
 ## Program
 
-https://github.com/umjammer/vavi-apps-fuse/blob/master/src/test/java/GoogleOCR.java
+https://github.com/umjammer/vavi-apps-fuse/blob/master/vavi-nio-file-sandbox/src/test/java/GoogleOCR.java
 
 ## Result 2020-03-11
 
