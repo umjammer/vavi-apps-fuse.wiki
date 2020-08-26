@@ -25,4 +25,4 @@ some application (like [iBunko](http://ibunko.jp/ibunkohd/)) cannot deal directo
 
 NameMap is specified as a Map argument of `Filesystems.newFileSystem(URI,Map)` using key `GatheredFileSystemProvider.ENV_NAME_MAP`
 
-[sample](https://github.com/umjammer/vavi-apps-fuse/tree/master/vavi-nio-file-gathered/src/test/java/vavi/nio/file/gathered/GatheredFileSystemProviderTest.java#L72)
+[sample](https://github.com/umjammer/vavi-apps-fuse/tree/master/vavi-nio-file-gathered/src/test/java/vavi/nio/file/gathered/GatheredFileSystemProviderTest.java#L73)
