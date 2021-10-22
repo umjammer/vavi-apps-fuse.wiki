@@ -10,12 +10,12 @@
 
 https://console.developers.google.com/
 
+download from [[credentials >> your_id >> download json]](https://console.developers.google.com/) 
+ and locate it into `${HOME}/.vavifuse/googledrive.json`
+
 #### Property Files
 
  1. application credential
-
-download from [[credentials >> your_id >> download json]](https://console.developers.google.com/) 
- and locate it into `${HOME}/.vavifuse/googledrive.json`
 
 ```shell
 $ cat ${HOME}/.vavifuse/google.properties
