@@ -1,4 +1,4 @@
-## Installation
+## Installation (1.1.6)
 
  * [googledrive (v3)](https://github.com/umjammer/vavi-apps-fuse/wiki#-googledrive-v3)
  * [onedrive (v1)](https://github.com/umjammer/vavi-apps-fuse/wiki#-onedrive-v1)
@@ -24,7 +24,7 @@ google.googledrive.scopes=https://www.googleapis.com/auth/drive
 google.googledrive.accessType=offline
 ```
 
- 2. user credential
+ 2. user credential (if you use `vavi.net.auth.oauth2.google.GoogleLocalAuthenticator`)
 
 ```shell
 $ cat ${HOME}/.vavifuse/credentials.properties
@@ -49,7 +49,7 @@ onedrive.clientSecret=your_client_swcret
 onedrive.redirectUrl=http://localhost:30000
 ```
 
- 2. user credential
+ 2. user credential (if you use `vavi.net.auth.oauth2.microsoft.MicrosoftLocalAuthenticator`)
 
 ```shell
 $ cat ${HOME}/.vavifuse/credentials.properties
@@ -75,7 +75,7 @@ microsoft.graph.redirectUrl=http://localhost:30000
 microsoft.graph.scopes=files.readwrite.all,offline_access,user.read
 ```
 
- 2. user credential 
+ 2. user credential (if you use `vavi.net.auth.oauth2.microsoft.MicrosoftLocalAuthenticator`)
 
 ```shell
 $ cat ${HOME}/.vavifuse/credentials.properties
