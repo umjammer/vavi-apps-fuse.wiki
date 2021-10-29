@@ -72,9 +72,10 @@ $ cat ${HOME}/.vavifuse/onedrive.properties
 microsoft.graph.clientId=your_client_id
 microsoft.graph.clientSecret=your_client_swcret
 microsoft.graph.redirectUrl=http://localhost:30000
+microsoft.graph.scopes=files.readwrite.all,offline_access,user.read
 ```
 
- 2. user credential
+ 2. user credential 
 
 ```shell
 $ cat ${HOME}/.vavifuse/credentials.properties
