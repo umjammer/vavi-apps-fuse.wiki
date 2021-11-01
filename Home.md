@@ -44,9 +44,11 @@ https://github.com/umjammer/OneDriveJavaSDK#registration
 
 ```shell
 $ cat ${HOME}/.vavifuse/onedrive.properties
+onedrive.applicationName=your_application_name
 onedrive.clientId=your_client_id
 onedrive.clientSecret=your_client_swcret
 onedrive.redirectUrl=http://localhost:30000
+onedrive.scopes=onedrive.readwrite
 ```
 
  2. user credential (if you use `vavi.net.auth.oauth2.microsoft.MicrosoftLocalAuthenticator`)
@@ -69,6 +71,7 @@ https://portal.azure.com/#blade/Microsoft_AAD_RegisteredApps/ApplicationsListBla
 
 ```shell
 $ cat ${HOME}/.vavifuse/onedrive.properties
+microsoft.graph.applicationName=your_application_name
 microsoft.graph.clientId=your_client_id
 microsoft.graph.clientSecret=your_client_swcret
 microsoft.graph.redirectUrl=http://localhost:30000
