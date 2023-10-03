@@ -20,7 +20,7 @@ https://github.com/umjammer/vavi-apps-fuse/blob/master/vavi-nio-file-sandbox/src
 
 ## Result 2020-03-11
 
-[例のチェッカー](https://github.com/umjammer/vavi-speech/blob/master/src/test/java/Test14.java)で校正してみる。
+[例のチェッカー](https://github.com/umjammer/vavi-speech/blob/master/src/test/java/SudachiTest.java)で校正してみる。
 極めて精度が良い。数年前とは別物になっている。500ページに渡り文字化けした記号の羅列が一つもなかった。後は、
 
  * 名字などの固有名詞
